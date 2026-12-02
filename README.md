@@ -1,9 +1,9 @@
 # PCA-EXP-4-MATRIX-ADDITION-WITH-UNIFIED-MEMORY AY 23-24
 <h3>AIM:</h3>
-<h3>ENTER YOUR NAME</h3>
-<h3>ENTER YOUR REGISTER NO</h3>
-<h3>EX. NO</h3>
-<h3>DATE</h3>
+<h3>ENTER YOUR NAME SUJITH MANO M</h3>
+<h3>ENTER YOUR REGISTER NO 212225220109</h3>
+<h3>EX. NO 4</h3>
+<h3>DATE 02.12.2026</h3>
 <h1> <align=center> MATRIX ADDITION WITH UNIFIED MEMORY </h3>
   Refer to the program sumMatrixGPUManaged.cu. Would removing the memsets below affect performance? If you can, check performance with nvprof or nvvp.</h3>
 
@@ -39,10 +39,10 @@ Allocate Host Memory
 22.	Reset the device using cudaDeviceReset and return from the main function.
 
 ## PROGRAM:
-TYPE YOUR CODE HERE
+CUDA : ADVANTAGES AND DISADVANTAGES
 
 ## OUTPUT:
-SHOW YOUR OUTPUT HERE
+ YOUTUBE LINK : https://youtu.be/IG_MXxNmg7Y?si=vClIOloSnTt5Skf8
 
 ## RESULT:
 Thus the program has been executed by using unified memory. It is observed that removing memset function has given less/more_______________time.
